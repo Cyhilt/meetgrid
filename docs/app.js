@@ -90,6 +90,7 @@ function results() {
   list.replaceChildren();
   const options = rank(group, Number(el('duration').value));
   el('total').textContent = options.length+' 个可选';
+  el('hint').textContent = options.length ? '首选 '+clock(options[0].start)+' – '+clock(options[0].end)+'　'+options[0].available.length+'/'+group.length+' 人可参加' : '暂无合适时段';
   el('more').hidden = options.length <= 3;
   el('more').textContent = expanded?'收起':'查看全部时段';
   if (!options.length) {

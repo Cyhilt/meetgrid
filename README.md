@@ -2,7 +2,7 @@
 
 四个同学约一小时讨论，群里陆续收到三张课表和一句“下午都行”。把每个人有空的半小时标在一张表里，直接找出能全程参加的人。
 
-[下载离线版](https://github.com/Cyhilt/meetgrid/archive/refs/heads/main.zip) · [排期逻辑](docs/scheduler.js) · [自动化测试](scheduler.test.js)
+[**打开排期工具 ↗**](https://cyhilt.github.io/meetgrid/) · [下载离线版](https://github.com/Cyhilt/meetgrid/archive/refs/heads/main.zip) · [排期逻辑](docs/scheduler.js) · [自动化测试](scheduler.test.js)
 
 解压后打开 `docs/index.html`。纯浏览器运行，无需注册、安装依赖或授权日历。
 

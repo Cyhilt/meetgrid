@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeetGrid · 小组排期</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="scheduler.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><strong><span>▦</span> MeetGrid</strong><small>北京时间　UTC+8</small></header>
+<main>
+  <div class="lead"><div><h1>找一段大家都有空的时间</h1><p>点击格子标记空闲时间，星标成员必须全程参加。</p></div>
+  <div class="settings"><label>会议日期<input id="day" type="date" required></label>
+  <label>会议时长<select id="duration"><option value="30">30 分钟</option><option selected value="60">60 分钟</option><option value="90">90 分钟</option><option value="120">120 分钟</option></select></label></div></div>
+  <div class="layout">
+  <section>
+    <div class="bar"><h2>空闲时间表</h2><button id="clear">清空空闲</button><button id="sample">载入示例</button></div>
+    <form id="add"><input id="name" placeholder="成员昵称" autocomplete="off" aria-label="成员昵称" maxlength="10" required><button class="primary">＋ 添加成员</button></form>
+    <p id="status" role="status"></p>
+    <div class="scroll"><table id="grid"></table></div>
+    <p class="legend">每格 30 分钟　<span>■ 有空</span>　□ 未标记　★ 必到</p>
+  </section>
+  <aside><div class="bar"><h2>推荐时段</h2><small id="total"></small></div>
+    <div id="results" aria-live="polite"></div><button id="more" hidden>查看全部时段</button>
+    <p>先满足必到成员，再按全程可参加人数排序。同分优先更早的时段。</p>
+    <p>导出 .ics 后请在日历中确认，不会自动向成员发送邀请。</p>
+  </aside>
+  </div>
+  <footer>单日排期 · 数据只保存在当前页面，刷新后重置。示例成员为虚构昵称。</footer>
+</main>
+</body></html>
